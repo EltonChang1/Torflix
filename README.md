@@ -73,15 +73,7 @@ cd apps/web && npm run build
 cd ../desktop/src-tauri && cargo tauri build
 ```
 
----
 
-## Limits (short)
-
-- **In-browser playback** depends on codec/container; not every torrent is playable in the browser.
-- **Magnets** need **`tr=`** trackers (no DHT yet in this stack).
-- **Inbound peers** need **`TORFLIX_BT_PORT`** (default **6881**, or legacy **`PYTORRENT_BT_PORT`**) reachable if you want remote peers.
-
----
 
 ## Data directory
 
